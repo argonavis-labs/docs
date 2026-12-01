@@ -42,7 +42,7 @@
             ]
           },
           {
-            "group": "Runners (frmly: Automations)",
+            "group": "Runners (formerly Automations)",
             "pages": [
               "runners/overview",
               "runners/heartbeat-and-daily-brief",
